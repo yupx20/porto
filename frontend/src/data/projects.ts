@@ -13,6 +13,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-06-29T13:42:00Z',
     github_url: 'https://github.com/yupx20/job-recommendation-chatbot',
+    project_url: 'https://job-recommendation-chatbot-yupx20.streamlit.app',
     is_featured: true,
     readme_html: `<h3>AI Job Recommender & Career Chatbot</h3>
 <p>An intelligent career assistant application designed to streamline job search workflows and CV optimization.</p>
@@ -39,6 +40,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-10-16T08:26:00Z',
     github_url: 'https://github.com/yupx20/resume-rag-chatbot',
+    project_url: 'https://resume-rag-chatbot-yupx20.vercel.app',
     is_featured: true,
     readme_html: `<h3>Resume Chatbot (Retrieval Augmented Generation)</h3>
 <p>Interactive conversational system grounded on personal resume documentation using semantic search and retrieval-augmented generation.</p>
@@ -64,6 +66,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-11-16T15:53:00Z',
     github_url: 'https://github.com/yupx20/sfia_skillmapping_project',
+    project_url: 'https://github.com/yupx20/sfia_skillmapping_project',
     is_featured: true,
     readme_html: `<h3>NLP Job Descriptions to SFIA Skills Mapping System</h3>
 <p>Research and development implementation for automated competency taxonomy alignment based on the global SFIA standard.</p>
@@ -88,6 +91,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-08-15T20:02:00Z',
     github_url: 'https://github.com/yupx20/what-to-buy',
+    project_url: 'https://github.com/yupx20/what-to-buy',
     is_featured: true,
     readme_html: `<h3>What to Buy - E-Commerce Storefront & Admin POS</h3>
 <p>Modern commercial platform combining customer ordering with back-office operations under a service-layer architecture.</p>
@@ -114,6 +118,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-07-29T22:51:00Z',
     github_url: 'https://github.com/yupx20/finselor',
+    project_url: 'https://finselor.vercel.app',
     is_featured: true,
     readme_html: `<h3>Finselor - Smart Personal Finance Manager</h3>
 <p>Personal finance management suite designed to give individuals granular control over cashflow and automated savings plans.</p>
@@ -140,6 +145,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2024-09-30T10:00:00Z',
     github_url: 'https://github.com/yupx20/growth_dashboard',
+    project_url: 'https://github.com/yupx20/growth_dashboard',
     is_featured: false,
     readme_html: `<h3>Telkom Growth Dashboard</h3>
 <p>Operational monitoring system designed for contract management and project workflow visibility at PT Telkom Indonesia.</p>
@@ -165,6 +171,7 @@ export const projects: Project[] = [
 //     forks: 0,
 //     last_commit: '2026-11-16T22:53:00Z',
 //     github_url: 'https://github.com/yupx20',
+//     project_url: '',
 //     is_featured: false,
 //     readme_html: `<h3>Demand Forecasting & Model Context Protocol (MCP) System</h3>
 // <p>End-to-end sales forecasting infrastructure serving enterprise planning requirements.</p>
@@ -191,6 +198,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-11-17T12:00:00Z',
     github_url: 'https://github.com/yupx20/porto',
+    project_url: 'https://yupx20.github.io/porto',
     is_featured: false,
     readme_html: `<h3>Persona Developer Portfolio</h3>
 <p>A distinctive developer portfolio combining personal resume showcase with interactive project grimoire, inspired by Persona design systems.</p>

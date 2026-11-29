@@ -254,9 +254,8 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   VIEW SOURCE
                 </span>
               </a>
-              {project.demo_url && (
-                <a
-                  href={project.demo_url}
+              <a
+                  href={project.project_url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-4 py-2 bg-thief-red text-comic-white
@@ -268,7 +267,6 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     LIVE DEMO
                   </span>
                 </a>
-              )}
             </div>
           </div>
         </motion.div>

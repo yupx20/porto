@@ -37,6 +37,7 @@ export interface Project {
   last_commit: string;      // ISO date string
   demo_url?: string;
   github_url: string;
+  project_url: string;
   readme_html?: string;     // sanitized markdown rendered to HTML
   is_featured: boolean;
 }
