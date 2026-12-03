@@ -40,7 +40,7 @@ export const projects: Project[] = [
     forks: 0,
     last_commit: '2026-10-16T08:26:00Z',
     github_url: 'https://github.com/yupx20/resume-rag-chatbot',
-    project_url: 'https://resume-rag-chatbot-yupx20.vercel.app',
+    project_url: 'https://resume-rag-chatbot.vercel.app',
     is_featured: true,
     readme_html: `<h3>Resume Chatbot (Retrieval Augmented Generation)</h3>
 <p>Interactive conversational system grounded on personal resume documentation using semantic search and retrieval-augmented generation.</p>
