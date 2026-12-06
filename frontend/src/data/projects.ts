@@ -1,217 +1,242 @@
 import type { Project } from '../types';
 
+/**
+ * Projects data synchronized with public repositories on github.com/yupx20.
+ */
 export const projects: Project[] = [
   {
     id: 1,
-    name: 'job-recommendation-chatbot',
+    name: 'fmcg-sales-forecasting',
     description:
-      'AI-powered career assistant and CV analyzer built with Streamlit, LangChain, and Google Gemini API. Extracts resume text via PyMuPDF, performs benchmark skill comparisons, delivers ATS keyword optimization, and provides interactive career consultation.',
+      'Interactive demand forecasting pipeline and Streamlit executive dashboard integrated with an authenticated FastAPI REST service and read-only Model Context Protocol (MCP) layer built on 190,757 Kaggle FMCG daily transactions.',
     primary_language: 'Python',
     language_color: '#3572A5',
-    topics: ['streamlit', 'langchain', 'langgraph', 'gemini-api', 'pymupdf', 'ats-optimization'],
-    stars: 1,
+    topics: ['fastapi', 'streamlit', 'prophet', 'mcp', 'plotly', 'docker'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-06-29T13:42:00Z',
-    github_url: 'https://github.com/yupx20/job-recommendation-chatbot',
-    project_url: 'https://job-recommendation-chatbot-yupx20.streamlit.app',
+    last_commit: '2026-12-06T02:00:36Z',
+    demo_url: 'https://fmcg-sales-forecasting-yupx20.streamlit.app',
+    github_url: 'https://github.com/yupx20/fmcg-sales-forecasting',
+    project_url: 'https://fmcg-sales-forecasting-yupx20.streamlit.app',
     is_featured: true,
-    readme_html: `<h3>AI Job Recommender & Career Chatbot</h3>
-<p>An intelligent career assistant application designed to streamline job search workflows and CV optimization.</p>
-<h4>Core Capabilities</h4>
+    readme_html: `<h3>FMCG Multi-Branch Sales Forecasting &amp; LLM Protocol Layer</h3>
+<p>End-to-end demand forecasting pipeline, authenticated FastAPI REST service, interactive Streamlit executive dashboard, and read-only Model Context Protocol (MCP) layer built on public Kaggle retail/FMCG distribution data.</p>
+<h4>Pipeline &amp; Architecture</h4>
 <ul>
-<li>Structured PDF CV text extraction using PyMuPDF</li>
-<li>Candidate profile parsing and skill gap evaluation against benchmark requirements</li>
-<li>ATS keyword optimization to enhance applicant visibility</li>
-<li>Interactive ReAct agent chatbot powered by LangChain, LangGraph, and Gemini API</li>
-<li>Configurable model parameters including temperature and token thresholds</li>
+<li>Ingests 190,757 daily transactions across 3 regional branches, 14 brands, and 30 SKUs into compressed Parquet storage</li>
+<li>Unifies SKUs into 7 canonical product families using Disjoint-Set Union-Find with zero alias collisions</li>
+<li>Runs 3-fold rolling-origin backtesting across Naive, SES, Holt (Damped Trend), and Prophet evaluated by WAPE</li>
+<li>Exposes HTTP Basic Auth FastAPI endpoints, interactive Plotly visualizations, and read-only MCP tools with 19 pytest unit tests</li>
 </ul>
 <h4>Tech Stack</h4>
-<p>Python, Streamlit, LangChain, LangGraph, Google Gemini API, PyMuPDF</p>`,
+<p>Python, FastAPI, Streamlit, Prophet, Plotly, Pandas, PyArrow, MCP, Docker, PyTest</p>`,
   },
   {
     id: 2,
-    name: 'resume-rag-chatbot',
+    name: 'finselor',
     description:
-      'Retrieval-Augmented Generation (RAG) conversational interface answering queries about professional background, skills, and experience directly from resume data using ChromaDB vector store and Groq LLM streaming.',
+      'Web-based smart personal finance management application with cashflow tracking, savings goals, AI-powered investment allocation via Google Gemini, and Excel/CSV exports, built with Next.js, FastAPI, and PostgreSQL (Neon).',
     primary_language: 'TypeScript',
     language_color: '#3178C6',
-    topics: ['nextjs', 'react', 'rag', 'groq', 'chromadb', 'sentence-transformers'],
-    stars: 1,
+    topics: ['nextjs', 'fastapi', 'postgresql', 'gemini-ai', 'docker', 'vercel'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-10-16T08:26:00Z',
+    last_commit: '2026-11-28T06:59:43Z',
+    demo_url: 'https://finselor.vercel.app',
+    github_url: 'https://github.com/yupx20/finselor',
+    project_url: 'https://finselor.vercel.app',
+    is_featured: true,
+    readme_html: `<h3>Finselor — Smart Personal Finance Manager</h3>
+<p>Fullstack personal finance suite deployed on Vercel (Next.js frontend + Python Serverless FastAPI backend) backed by Neon PostgreSQL.</p>
+<h4>Key Features</h4>
+<ul>
+<li>Cashflow dashboard with monthly KPI cards, 6-month trends, and category breakdowns</li>
+<li>Transactions manager and savings goals with progress tracking and quick deposit presets</li>
+<li>AI Investment Advisor generating risk-profile-matched allocations via Google Gemini with anonymized prompts</li>
+<li>Styled Excel (.xlsx) and CSV data export plus automatic browser localStorage Demo Mode fallback</li>
+</ul>
+<h4>Tech Stack</h4>
+<p>Next.js, TypeScript, FastAPI, PostgreSQL (AsyncPG / Neon), Google Gemini API, Docker</p>`,
+  },
+  {
+    id: 3,
+    name: 'sfia_skillmapping_project',
+    description:
+      'NLP thesis project and interactive Flask web application for extracting IT technical skills from 1,391 LinkedIn and JobStreet postings and mapping them into the SFIA 9 competency taxonomy across Levels 1-7.',
+    primary_language: 'Python',
+    language_color: '#3572A5',
+    topics: ['nlp', 'flask', 'keybert', 'skillner', 'sfia-9', 'docker'],
+    stars: 0,
+    forks: 0,
+    last_commit: '2026-11-10T06:09:22Z',
+    github_url: 'https://github.com/yupx20/sfia_skillmapping_project',
+    project_url: 'https://github.com/yupx20/sfia_skillmapping_project',
+    is_featured: true,
+    readme_html: `<h3>SFIA Skill Mapping &amp; Competency Intelligence</h3>
+<p>End-to-end NLP framework and Flask web application mapping unstructured job descriptions into 147 SFIA 9 skills and 672 level statements.</p>
+<h4>Methodology &amp; Results</h4>
+<ul>
+<li>5-stage NLP pipeline: cleaning, multilingual Indonesian translation, SkillNER + WordNet Query Expansion + KeyBERT extraction, TF-IDF cosine similarity mapping, and hierarchical level expansion</li>
+<li>Achieved 79.58% F1-score (94.94% recall) on the Computer Science benchmark cluster</li>
+<li>Interactive Flask web UI supporting live LinkedIn/JobStreet scraping, model switching, threshold tuning, SFIA radar charts, and JSON export</li>
+</ul>
+<h4>Tech Stack</h4>
+<p>Python, Flask, SkillNER, KeyBERT (all-MiniLM-L6-v2), WordNet, TF-IDF, JavaScript, Docker</p>`,
+  },
+  {
+    id: 4,
+    name: 'resume-rag-chatbot',
+    description:
+      'Retrieval-Augmented Generation (RAG) chatbot answering questions about background, skills, and experience directly from resume PDF using Python vector ingestion, ChromaDB, Sentence Transformers, and Groq API streaming.',
+    primary_language: 'JavaScript',
+    language_color: '#F1E05A',
+    topics: ['nextjs', 'react', 'rag', 'groq', 'chromadb', 'sentence-transformers'],
+    stars: 0,
+    forks: 0,
+    last_commit: '2026-10-16T01:26:54Z',
+    demo_url: 'https://resume-rag-chatbot.vercel.app',
     github_url: 'https://github.com/yupx20/resume-rag-chatbot',
     project_url: 'https://resume-rag-chatbot.vercel.app',
     is_featured: true,
     readme_html: `<h3>Resume Chatbot (Retrieval Augmented Generation)</h3>
-<p>Interactive conversational system grounded on personal resume documentation using semantic search and retrieval-augmented generation.</p>
+<p>Interactive conversational interface grounded on personal resume documentation using semantic search and RAG, deployed on Vercel.</p>
 <h4>System Architecture</h4>
 <ul>
-<li>Python ingestion pipeline parses source PDF and performs semantic chunking</li>
-<li>Computes dense vector embeddings using ChromaDB and Sentence Transformers (all-MiniLM-L6-v2)</li>
-<li>Next.js App Router API retrieves top matched context vectors</li>
-<li>Fast token streaming powered by Groq API inference</li>
+<li>Python ingestion script parses resume PDF, chunks text, and computes dense embeddings with ChromaDB and Sentence Transformers (all-MiniLM-L6-v2)</li>
+<li>Exports precomputed embeddings into JSON for low-latency serverless retrieval</li>
+<li>Next.js App Router API matches relevant sections and streams responses via Groq API</li>
 </ul>
 <h4>Tech Stack</h4>
-<p>Next.js 15, React 19, Python, ChromaDB, Sentence Transformers, Groq API</p>`,
+<p>Next.js 15, React 19, JavaScript, Python, ChromaDB, Sentence Transformers, Groq API</p>`,
   },
   {
-    id: 3,
-    name: 'sfia-skillmapping-project',
+    id: 5,
+    name: 'job-recommendation-chatbot',
     description:
-      'Research & development system utilizing Natural Language Processing to extract, parse, and match technical competencies from unstructured job specifications to the international SFIA (Skills Framework for the Information Age) taxonomy.',
+      'AI career assistant built with Streamlit, PyMuPDF, LangChain, LangGraph, and Google Gemini API. Analyzes uploaded PDF CVs to recommend top job roles, highlight skill gaps, optimize ATS keywords, and answer career inquiries.',
     primary_language: 'Python',
     language_color: '#3572A5',
-    topics: ['nlp', 'transformers', 'keybert', 'skillner', 'sfia', 'query-expansion'],
-    stars: 1,
+    topics: ['streamlit', 'langchain', 'langgraph', 'gemini-api', 'pymupdf', 'ats'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-11-16T15:53:00Z',
-    github_url: 'https://github.com/yupx20/sfia_skillmapping_project',
-    project_url: 'https://github.com/yupx20/sfia_skillmapping_project',
+    last_commit: '2026-06-20T16:07:23Z',
+    demo_url: 'https://job-recommendation-chatbot-yupx20.streamlit.app',
+    github_url: 'https://github.com/yupx20/job-recommendation-chatbot',
+    project_url: 'https://job-recommendation-chatbot-yupx20.streamlit.app',
     is_featured: true,
-    readme_html: `<h3>NLP Job Descriptions to SFIA Skills Mapping System</h3>
-<p>Research and development implementation for automated competency taxonomy alignment based on the global SFIA standard.</p>
-<h4>Methodology & Results</h4>
+    readme_html: `<h3>AI Job Recommender &amp; Chatbot</h3>
+<p>AI-powered career assistant providing personalized job recommendations, ATS keyword analysis, and interactive career consultation.</p>
+<h4>Core Capabilities</h4>
 <ul>
-<li>Engineered extraction and parsing algorithms for varied job specification formats</li>
-<li>Custom pipeline integrating SkillNER entity recognition, semantic Query Expansion, and KeyBERT transformer modeling</li>
-<li>Achieved 0.79 F1-score across evaluated technical competency benchmarks</li>
+<li>Extracts and parses uploaded PDF CV content using PyMuPDF</li>
+<li>Recommends top 3 suited job roles with structured reasoning and skill gap analysis</li>
+<li>Suggests ATS optimization keywords and runs a LangGraph ReAct agent for follow-up Q&amp;A</li>
+<li>Supports configurable Gemini 2.5 / 2.0 Flash models, temperature, and token limits</li>
 </ul>
 <h4>Tech Stack</h4>
-<p>Python, KeyBERT, SkillNER, Transformers, Natural Language Processing, SFIA 9</p>`,
+<p>Python, Streamlit, PyMuPDF, LangChain, LangGraph, Google Gemini API</p>`,
   },
   {
-    id: 4,
+    id: 6,
     name: 'what-to-buy',
     description:
-      'Fullstack e-commerce storefront and admin POS system for beverage retail built with Laravel, Blade templates, Tailwind CSS, and Vite. Implements drink customization, session cart, live order tracking, and KPI monitoring.',
+      'E-commerce storefront and admin POS platform for a boutique beverage shop built with Laravel 13, PHP 8.3+, Blade templates, Tailwind CSS 4, and Vite 8. Features drink customization, session cart, live order tracking, and KPI monitoring.',
     primary_language: 'PHP',
     language_color: '#4F5D95',
-    topics: ['laravel', 'php', 'tailwindcss', 'vite', 'blade', 'pos-system'],
-    stars: 1,
+    topics: ['laravel', 'php', 'blade', 'tailwindcss', 'vite', 'pos-system'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-08-15T20:02:00Z',
+    last_commit: '2026-08-15T13:02:14Z',
     github_url: 'https://github.com/yupx20/what-to-buy',
     project_url: 'https://github.com/yupx20/what-to-buy',
     is_featured: true,
-    readme_html: `<h3>What to Buy - E-Commerce Storefront & Admin POS</h3>
-<p>Modern commercial platform combining customer ordering with back-office operations under a service-layer architecture.</p>
+    readme_html: `<h3>What to Buy — E-Commerce Storefront &amp; Admin POS</h3>
+<p>Fullstack commercial platform combining a customer storefront with back-office point-of-sale and inventory workflows.</p>
 <h4>Features</h4>
 <ul>
-<li>Product discovery with category filtering and real-time drink customization</li>
-<li>Session-based shopping cart with automated subtotal, tax, and delivery computation</li>
-<li>Two-step checkout flow with dynamic multi-stage order tracking</li>
-<li>Administrative dashboard tracking revenue, inventory thresholds, and order execution</li>
-<li>Role-based authentication and operational audit logging</li>
+<li>Product discovery with category tabs, promotional badges, and modal-based drink customization</li>
+<li>Session-based cart with real-time tax calculation, two-step checkout, and live 15-second polling order tracking</li>
+<li>Admin dashboard for cached KPI metrics, order operations queue, low-stock alerts, and community review moderation</li>
 </ul>
 <h4>Tech Stack</h4>
 <p>PHP 8.3+, Laravel 13, Blade, Tailwind CSS 4, Vite 8, MySQL</p>`,
   },
   {
-    id: 5,
-    name: 'finselor',
+    id: 7,
+    name: 'growth_dashboard',
     description:
-      'Fullstack personal finance management application with AI investment advisory. Provides income/expense tracking, visual savings goal progression, asset allocation advisory based on risk profile, and JWT-authenticated FastAPI backend.',
-    primary_language: 'TypeScript',
-    language_color: '#3178C6',
-    topics: ['nextjs', 'fastapi', 'postgresql', 'gemini-ai', 'docker', 'jwt'],
-    stars: 1,
+      'Web-based monitoring dashboard developed with a Django backend and JavaScript/React frontend to streamline contract tracking, data integration, and operational reporting.',
+    primary_language: 'JavaScript',
+    language_color: '#F1E05A',
+    topics: ['django', 'python', 'javascript', 'react', 'dashboard', 'sql'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-07-29T22:51:00Z',
-    github_url: 'https://github.com/yupx20/finselor',
-    project_url: 'https://finselor.vercel.app',
-    is_featured: true,
-    readme_html: `<h3>Finselor - Smart Personal Finance Manager</h3>
-<p>Personal finance management suite designed to give individuals granular control over cashflow and automated savings plans.</p>
-<h4>Key Features</h4>
-<ul>
-<li>Monthly cashflow monitoring with categorised income and expense distribution</li>
-<li>Targeted savings goals with milestone tracking and deposit tracking</li>
-<li>Surplus-based asset allocation suggestions generated via Google Gemini AI integration</li>
-<li>Data export functionality to styled Excel and CSV files</li>
-<li>Secure token-based JWT authentication and bcrypt password hashing</li>
-</ul>
-<h4>Tech Stack</h4>
-<p>Next.js 16, FastAPI, PostgreSQL, Google Gemini API, Docker, Tailwind CSS</p>`,
-  },
-  {
-    id: 6,
-    name: 'growth-dashboard',
-    description:
-      'Internal monitoring dashboard developed during internship at PT Telkom Indonesia for contract tracking and operational reporting. Built with Django backend, React frontend, and optimized relational database queries.',
-    primary_language: 'Python',
-    language_color: '#3572A5',
-    topics: ['django', 'react', 'postgresql', 'telkom', 'internal-dashboard'],
-    stars: 1,
-    forks: 0,
-    last_commit: '2024-09-30T10:00:00Z',
+    last_commit: '2025-02-27T08:08:20Z',
     github_url: 'https://github.com/yupx20/growth_dashboard',
     project_url: 'https://github.com/yupx20/growth_dashboard',
     is_featured: false,
-    readme_html: `<h3>Telkom Growth Dashboard</h3>
-<p>Operational monitoring system designed for contract management and project workflow visibility at PT Telkom Indonesia.</p>
-<h4>Contributions</h4>
+    readme_html: `<h3>Growth Dashboard</h3>
+<p>Fullstack monitoring dashboard integrating a Django backend (<code>djangobackend/</code>) with a modern JavaScript frontend (<code>frontend/</code>).</p>
+<h4>Highlights</h4>
 <ul>
-<li>Maintained and expanded Django REST backend services for high-availability reporting</li>
-<li>Engineered normalized relational SQL database architecture for project tracking</li>
-<li>Optimized API response latency and streamlined frontend-backend dataflow in React</li>
-<li>Collaborated via Git version control across multi-disciplinary engineering teams</li>
+<li>Django backend services managing relational database queries and API endpoints</li>
+<li>Frontend interface built for contract tracking and operational performance visibility</li>
+<li>Optimized dataflow across frontend, server, and database layers</li>
 </ul>
 <h4>Tech Stack</h4>
-<p>Python, Django, React.js, PostgreSQL, REST APIs, Git</p>`,
+<p>JavaScript, Python, Django, HTML, CSS</p>`,
   },
-//   {
-//     id: 7,
-//     name: 'demand-forecasting-mcp',
-//     description:
-//       'Sales demand forecasting service, Model Context Protocol (MCP) server, and Streamlit executive dashboard for PT Borwita Citra Prima. Implements multi-model backtesting evaluated by WAPE metric.',
-//     primary_language: 'Python',
-//     language_color: '#3572A5',
-//     topics: ['forecasting', 'prophet', 'fastapi', 'streamlit', 'mcp', 'pandas'],
-//     stars: 1,
-//     forks: 0,
-//     last_commit: '2026-11-16T22:53:00Z',
-//     github_url: 'https://github.com/yupx20',
-//     project_url: '',
-//     is_featured: false,
-//     readme_html: `<h3>Demand Forecasting & Model Context Protocol (MCP) System</h3>
-// <p>End-to-end sales forecasting infrastructure serving enterprise planning requirements.</p>
-// <h4>System Features</h4>
-// <ul>
-// <li>Data aggregation pipeline resolving product identity via connected components</li>
-// <li>Multi-model backtesting comparing Naive, SES, Holt, and Prophet forecasting engines</li>
-// <li>Automated model selection optimized against Weighted Absolute Percentage Error (WAPE)</li>
-// <li>FastAPI REST microservice and Streamlit executive dashboard</li>
-// <li>Model Context Protocol (MCP) tool provider enabling enterprise LLM queries</li>
-// </ul>
-// <h4>Tech Stack</h4>
-// <p>Python, FastAPI, Streamlit, Prophet, Baserow, MCP</p>`,
-//   },
   {
-    id: 7,
+    id: 8,
+    name: 'kmean_image_segmentation',
+    description:
+      'Computer vision project implementing image segmentation using the K-Means clustering algorithm in OpenCV with LAB color space conversion, NumPy reshaping, and Matplotlib visualization.',
+    primary_language: 'Python',
+    language_color: '#3572A5',
+    topics: ['python', 'opencv', 'k-means', 'computer-vision', 'numpy', 'matplotlib'],
+    stars: 0,
+    forks: 0,
+    last_commit: '2025-02-27T03:59:43Z',
+    github_url: 'https://github.com/yupx20/kmean_image_segmentation',
+    project_url: 'https://github.com/yupx20/kmean_image_segmentation',
+    is_featured: false,
+    readme_html: `<h3>Image Segmentation using K-Means Clustering</h3>
+<p>Image segmentation pipeline applying unsupervised K-Means clustering for color-based region partitioning.</p>
+<h4>Implementation Details</h4>
+<ul>
+<li>Converts BGR images to LAB color space via OpenCV for perceptual color differentiation</li>
+<li>Reshapes image tensors into float32 pixel arrays using NumPy and executes OpenCV K-Means clustering</li>
+<li>Visualizes segmented output alongside original imagery with Matplotlib</li>
+</ul>
+<h4>Tech Stack</h4>
+<p>Python, OpenCV, NumPy, Matplotlib</p>`,
+  },
+  {
+    id: 9,
     name: 'porto',
     description:
-      'Persona-themed developer portfolio and project showcase with high-contrast JRPG aesthetic, responsive layout, interactive status dossier, and project grimoire. Built with React 19, Tailwind CSS v4, and Vite.',
+      'Persona-themed developer portfolio and project showcase featuring high-contrast JRPG UI, interactive skill radar, confidant dossier, secret terminal, and automated GitHub Pages deployment.',
     primary_language: 'TypeScript',
     language_color: '#3178C6',
-    topics: ['react', 'typescript', 'tailwindcss', 'vite', 'portfolio', 'persona'],
-    stars: 1,
+    topics: ['react', 'typescript', 'tailwindcss', 'vite', 'motion', 'github-pages'],
+    stars: 0,
     forks: 0,
-    last_commit: '2026-11-17T12:00:00Z',
+    last_commit: '2026-12-03T05:12:51Z',
+    demo_url: 'https://yupx20.github.io/porto',
     github_url: 'https://github.com/yupx20/porto',
     project_url: 'https://yupx20.github.io/porto',
     is_featured: false,
     readme_html: `<h3>Persona Developer Portfolio</h3>
-<p>A distinctive developer portfolio combining personal resume showcase with interactive project grimoire, inspired by Persona design systems.</p>
+<p>Developer portfolio combining personal resume dossier with an interactive project grimoire, styled with a Persona-inspired design system.</p>
 <h4>Features</h4>
 <ul>
-<li>High-contrast angular layout and halftone visual styling</li>
-<li>Interactive technical status dossier and skill radar chart</li>
-<li>Filterable project grimoire with modal markdown previews</li>
-<li>Tactile Web Audio API sound effect integration</li>
-<li>Optimized for static deployment via GitHub Pages</li>
+<li>High-contrast angular layout, halftone textures, and tactile Web Audio API sound effects</li>
+<li>Interactive skill proficiency radar chart and categorized status screen</li>
+<li>Filterable project grimoire with README previews and global CLI terminal overlay</li>
+<li>Automated static build and deployment via GitHub Actions to GitHub Pages</li>
 </ul>
 <h4>Tech Stack</h4>
-<p>React 19, TypeScript, Tailwind CSS 4, Vite 8, Motion</p>`,
+<p>React 19, TypeScript, Tailwind CSS 4, Motion, Vite 8</p>`,
   },
 ];
 
