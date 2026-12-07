@@ -211,33 +211,33 @@ export const projects: Project[] = [
 <h4>Tech Stack</h4>
 <p>Python, OpenCV, NumPy, Matplotlib</p>`,
   },
-  {
-    id: 9,
-    name: 'porto',
-    description:
-      'Persona-themed developer portfolio and project showcase featuring high-contrast JRPG UI, interactive skill radar, confidant dossier, secret terminal, and automated GitHub Pages deployment.',
-    primary_language: 'TypeScript',
-    language_color: '#3178C6',
-    topics: ['react', 'typescript', 'tailwindcss', 'vite', 'motion', 'github-pages'],
-    stars: 0,
-    forks: 0,
-    last_commit: '2026-12-03T05:12:51Z',
-    demo_url: 'https://yupx20.github.io/porto',
-    github_url: 'https://github.com/yupx20/porto',
-    project_url: 'https://yupx20.github.io/porto',
-    is_featured: false,
-    readme_html: `<h3>Persona Developer Portfolio</h3>
-<p>Developer portfolio combining personal resume dossier with an interactive project grimoire, styled with a Persona-inspired design system.</p>
-<h4>Features</h4>
-<ul>
-<li>High-contrast angular layout, halftone textures, and tactile Web Audio API sound effects</li>
-<li>Interactive skill proficiency radar chart and categorized status screen</li>
-<li>Filterable project grimoire with README previews and global CLI terminal overlay</li>
-<li>Automated static build and deployment via GitHub Actions to GitHub Pages</li>
-</ul>
-<h4>Tech Stack</h4>
-<p>React 19, TypeScript, Tailwind CSS 4, Motion, Vite 8</p>`,
-  },
+//   {
+//     id: 9,
+//     name: 'porto',
+//     description:
+//       'Persona-themed developer portfolio and project showcase featuring high-contrast JRPG UI, interactive skill radar, confidant dossier, secret terminal, and automated GitHub Pages deployment.',
+//     primary_language: 'TypeScript',
+//     language_color: '#3178C6',
+//     topics: ['react', 'typescript', 'tailwindcss', 'vite', 'motion', 'github-pages'],
+//     stars: 0,
+//     forks: 0,
+//     last_commit: '2026-12-03T05:12:51Z',
+//     demo_url: 'https://yupx20.github.io/porto',
+//     github_url: 'https://github.com/yupx20/porto',
+//     project_url: 'https://yupx20.github.io/porto',
+//     is_featured: false,
+//     readme_html: `<h3>Persona Developer Portfolio</h3>
+// <p>Developer portfolio combining personal resume dossier with an interactive project grimoire, styled with a Persona-inspired design system.</p>
+// <h4>Features</h4>
+// <ul>
+// <li>High-contrast angular layout, halftone textures, and tactile Web Audio API sound effects</li>
+// <li>Interactive skill proficiency radar chart and categorized status screen</li>
+// <li>Filterable project grimoire with README previews and global CLI terminal overlay</li>
+// <li>Automated static build and deployment via GitHub Actions to GitHub Pages</li>
+// </ul>
+// <h4>Tech Stack</h4>
+// <p>React 19, TypeScript, Tailwind CSS 4, Motion, Vite 8</p>`,
+//   },
 ];
 
 /** Get unique languages from all projects */
